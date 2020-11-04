@@ -5,6 +5,19 @@
 #
 ### Category (카테고리 종류들)
 ### GET `http://3.34.77.7/api/categories`
+## Response EX)
+- highlighting_url 추가
+```
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "skin",
+      "url": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/IDIllust/ic/ic_category/ic_category_10_skin.png",
+      "highlighting_url": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/IDIllust/ic/ic_category_black/ic_category_10_skin.png"
+    }
+}
+```
 #
 ### Component (컴포넌트 종류들)
 ### GET `http://3.34.77.7/api/categories/{categoryId}/components`
